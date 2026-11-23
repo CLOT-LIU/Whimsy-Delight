@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/pressure_plate_down",
+  "textures": {
+    "texture": "whimsy_delight:block/beef_bamboo_planks"
+  }
+}

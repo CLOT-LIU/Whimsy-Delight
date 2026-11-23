@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "whimsy_delight:lobster_pumpkin"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  },
+  "result": [
+    {
+      "item": "whimsy_delight:lobster_meat_raw",
+      "count": 3
+    },
+    {
+      "item": "whimsy_delight:lobster_paste_raw",
+      "count": 1
+    }
+  ],
+  "sound": "minecraft:item.axe.strip"
+}

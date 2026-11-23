@@ -12,6 +12,7 @@ import net.minecraftforge.common.data.ExistingFileHelper;
 import net.zhaiji.whimsy_delight.WhimsyDelight;
 import net.zhaiji.whimsy_delight.block.LobsterPumpkinAttachedBlock;
 import net.zhaiji.whimsy_delight.block.LobsterPumpkinStemAttachedBlock;
+import net.zhaiji.whimsy_delight.block.RoseSalmonCropBlock;
 import net.zhaiji.whimsy_delight.init.WDBlocks;
 import net.minecraftforge.client.model.generators.ConfiguredModel;
 
@@ -37,6 +38,8 @@ public class BlockStateProvider extends net.minecraftforge.client.model.generato
         sturgeonRoeberry();
         lobsterPumpkin();
         baconKelp();
+        roseSalmon();
+        beefBamboo();
     }
 
     private void craftStation() {
@@ -278,5 +281,70 @@ public class BlockStateProvider extends net.minecraftforge.client.model.generato
         ModelFile plantModel = models().cross("bacon_kelp_plant", modLoc("block/bacon_kelp_plant"));
         getVariantBuilder(WDBlocks.BACON_KELP_PLANT.get())
             .forAllStates(state -> ConfiguredModel.builder().modelFile(plantModel).build());
+    }
+
+    private void roseSalmon() {
+        // 玫鲑作物：7 个生长阶段（age 0~6），使用手写交叉模型 rose_salmon_stage_1~7
+        Block block = WDBlocks.ROSE_SALMON.get();
+        for (int age = 0; age <= 6; age++) {
+            ModelFile modelFile = models().getExistingFile(modLoc("block/rose_salmon_stage_" + (age + 1)));
+            getVariantBuilder(block)
+                .partialState()
+                .with(RoseSalmonCropBlock.AGE, age)
+                .modelForState()
+                .modelFile(modelFile)
+                .addModel();
+        }
+    }
+
+    // —— 肥牛竹笋系列 ——
+    // 简单方块、去皮竹块走 datagen 自动生成 blockstate + 方块模型
+    // 楼梯/台阶/栅栏/按钮/压力板因为需要手写 blockstate，用 getVariantBuilder 手写
+    private void beefBamboo() {
+        // 竹板（cubeAll）
+        ModelFile planksModel = models().cubeAll("beef_bamboo_planks",
+            modLoc("block/beef_bamboo_planks"));
+        simpleBlock(WDBlocks.BEEF_BAMBOO_PLANKS.get(), planksModel);
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_PLANKS.get(), planksModel);
+
+        // 竹马赛克（cubeAll）
+        ModelFile mosaicModel = models().cubeAll("beef_bamboo_mosaic",
+            modLoc("block/beef_bamboo_mosaic"));
+        simpleBlock(WDBlocks.BEEF_BAMBOO_MOSAIC.get(), mosaicModel);
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_MOSAIC.get(), mosaicModel);
+
+        // 去皮竹块（RotatedPillarBlock：三方向）
+        RotatedPillarBlock bambooBlock = (RotatedPillarBlock) WDBlocks.BEEF_BAMBOO_BLOCK.get();
+        ModelFile vertical = models().cubeColumn("beef_bamboo_block",
+            modLoc("block/beef_bamboo_block_side"),
+            modLoc("block/beef_bamboo_block_top"));
+        ModelFile horizontal = models().cubeColumnHorizontal("beef_bamboo_block_horizontal",
+            modLoc("block/beef_bamboo_block_side"),
+            modLoc("block/beef_bamboo_block_top"));
+        getVariantBuilder(bambooBlock)
+            .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Y)
+                .modelForState().modelFile(vertical).addModel()
+            .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.X)
+                .modelForState().modelFile(horizontal).rotationX(90).addModel()
+            .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Z)
+                .modelForState().modelFile(horizontal).rotationX(90).rotationY(90).addModel();
+        simpleBlockItem(bambooBlock, vertical);
+
+        // 楼梯/台阶/栅栏/按钮/压力板：blockstate 手写（JSON 在 blockstates 目录），
+        // 物品模型继承方块模型。方块模型用 parent 继承原版模板。
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_STAIRS.get(),
+            models().getExistingFile(modLoc("block/beef_bamboo_planks_stairs")));
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_SLAB.get(),
+            models().getExistingFile(modLoc("block/beef_bamboo_planks_slab")));
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_FENCE.get(),
+            models().getExistingFile(modLoc("block/beef_bamboo_planks_fence_inventory")));
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_BUTTON.get(),
+            models().getExistingFile(modLoc("block/beef_bamboo_planks_button_inventory")));
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_PRESSURE_PLATE.get(),
+            models().getExistingFile(modLoc("block/beef_bamboo_planks_pressure_plate")));
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_MOSAIC_STAIRS.get(),
+            models().getExistingFile(modLoc("block/beef_bamboo_mosaic_stairs")));
+        simpleBlockItem(WDBlocks.BEEF_BAMBOO_MOSAIC_SLAB.get(),
+            models().getExistingFile(modLoc("block/beef_bamboo_mosaic_slab")));
     }
 }

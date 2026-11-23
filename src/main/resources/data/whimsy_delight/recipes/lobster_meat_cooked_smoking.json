@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": { "item": "whimsy_delight:lobster_meat_raw" },
+  "result": "whimsy_delight:lobster_meat_cooked",
+  "experience": 0.35,
+  "cookingtime": 100
+}

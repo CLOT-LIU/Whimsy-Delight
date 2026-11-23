@@ -153,4 +153,204 @@ public class WDItems {
         "bacon_kelp",
         () -> new BlockItem(WDBlocks.BACON_KELP.get(), new Item.Properties())
     );
+
+    // 玫鲑（产物，用于工作站切割）
+    public static final RegistryObject<Item> ROSE_SALMON = ITEM.register(
+        "rose_salmon",
+        () -> new Item(new Item.Properties())
+    );
+
+    // 玫鲑叶子
+    public static final RegistryObject<Item> ROSE_SALMON_LEAVES = ITEM.register(
+        "rose_salmon_leaves",
+        () -> new Item(new Item.Properties())
+    );
+
+    // 玫鲑子房
+    public static final RegistryObject<Item> ROSE_SALMON_OVARY = ITEM.register(
+        "rose_salmon_ovary",
+        () -> new Item(new Item.Properties())
+    );
+
+    // 玫鲑寿司
+    public static final RegistryObject<Item> ROSE_SALMON_SUSHI = ITEM.register(
+        "rose_salmon_sushi",
+        () -> new Item(new Item.Properties())
+    );
+
+    // 玫鲑花束
+    public static final RegistryObject<Item> ROSE_SALMON_BOUQUET = ITEM.register(
+        "rose_salmon_bouquet",
+        () -> new Item(new Item.Properties())
+    );
+
+    // 玫鲑鱼籽（种子，右键耕地上种植）
+    public static final RegistryObject<Item> ROSE_SALMON_ROE = ITEM.register(
+        "rose_salmon_roe",
+        () -> new ItemNameBlockItem(WDBlocks.ROSE_SALMON.get(), new Item.Properties())
+    );
+
+    // 盛开花之恋
+    public static final RegistryObject<Item> BLOOMING_FLOWER_OF_LOVE = ITEM.register(
+        "blooming_flower_of_love",
+        () -> new Item(new Item.Properties())
+    );
+
+    // 丰收花之恋
+    public static final RegistryObject<Item> FRUITFUL_FLOWER_OF_LOVE = ITEM.register(
+        "fruitful_flower_of_love",
+        () -> new Item(new Item.Properties())
+    );
+
+    // —— 肥牛竹笋系列 BlockItem ——
+    public static final RegistryObject<Item> BEEF_BAMBOO_PLANKS = ITEM.register(
+        "beef_bamboo_planks",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_PLANKS.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_PLANKS_STAIRS = ITEM.register(
+        "beef_bamboo_planks_stairs",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_STAIRS.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_PLANKS_SLAB = ITEM.register(
+        "beef_bamboo_planks_slab",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_SLAB.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_PLANKS_FENCE = ITEM.register(
+        "beef_bamboo_planks_fence",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_FENCE.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_PLANKS_BUTTON = ITEM.register(
+        "beef_bamboo_planks_button",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_BUTTON.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_PLANKS_PRESSURE_PLATE = ITEM.register(
+        "beef_bamboo_planks_pressure_plate",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_PLANKS_PRESSURE_PLATE.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_MOSAIC = ITEM.register(
+        "beef_bamboo_mosaic",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_MOSAIC.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_MOSAIC_STAIRS = ITEM.register(
+        "beef_bamboo_mosaic_stairs",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_MOSAIC_STAIRS.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_MOSAIC_SLAB = ITEM.register(
+        "beef_bamboo_mosaic_slab",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_MOSAIC_SLAB.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO_BLOCK = ITEM.register(
+        "beef_bamboo_block",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO_BLOCK.get(), new Item.Properties())
+    );
+
+    public static final RegistryObject<Item> BEEF_BAMBOO = ITEM.register(
+        "beef_bamboo",
+        () -> new BlockItem(WDBlocks.BEEF_BAMBOO.get(), new Item.Properties())
+    );
+
+    // —— 肥牛竹笋食物系列 ——
+    // 肥牛竹笋（生吃）
+    public static final RegistryObject<Item> BEEF_BAMBOO_SHOOT = ITEM.register(
+        "beef_bamboo_shoot",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(2).saturationMod(0.3F).build()
+        ))
+    );
+
+    // 肥牛竹笋片（生）
+    public static final RegistryObject<Item> BEEF_BAMBOO_SHOOT_SLICE = ITEM.register(
+        "beef_bamboo_shoot_slice",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(1).saturationMod(0.2F).build()
+        ))
+    );
+
+    // 肥牛竹笋片（熟）
+    public static final RegistryObject<Item> BEEF_BAMBOO_SHOOT_SLICE_COOKED = ITEM.register(
+        "beef_bamboo_shoot_slice_cooked",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(4).saturationMod(0.6F).build()
+        ))
+    );
+
+    // 培根海带（生）
+    public static final RegistryObject<Item> BACON_KELP_RAW = ITEM.register(
+        "bacon_kelp_raw",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(2).saturationMod(0.2F).build()
+        ))
+    );
+
+    // 培根海带（熟）
+    public static final RegistryObject<Item> BACON_KELP_COOKED = ITEM.register(
+        "bacon_kelp_cooked",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(6).saturationMod(0.8F).build()
+        ))
+    );
+
+    // 竹筒（材料）
+    public static final RegistryObject<Item> BAMBOO_TUBE = ITEM.register(
+        "bamboo_tube",
+        () -> new Item(new Item.Properties())
+    );
+
+    // 竹筒饭（生）
+    public static final RegistryObject<Item> BAMBOO_TUBE_RICE = ITEM.register(
+        "bamboo_tube_rice",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(4).saturationMod(0.4F).build()
+        ))
+    );
+
+    // 竹筒饭（熟）
+    public static final RegistryObject<Item> BAMBOO_TUBE_RICE_COOKED = ITEM.register(
+        "bamboo_tube_rice_cooked",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(8).saturationMod(0.8F).build()
+        ))
+    );
+
+    // —— 龙虾南瓜切制产物 ——
+    // 生龙虾肉
+    public static final RegistryObject<Item> LOBSTER_MEAT_RAW = ITEM.register(
+        "lobster_meat_raw",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(2).saturationMod(0.2F).build()
+        ))
+    );
+
+    // 生龙虾膏
+    public static final RegistryObject<Item> LOBSTER_PASTE_RAW = ITEM.register(
+        "lobster_paste_raw",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(3).saturationMod(0.3F).build()
+        ))
+    );
+
+    // 熟龙虾肉
+    public static final RegistryObject<Item> LOBSTER_MEAT_COOKED = ITEM.register(
+        "lobster_meat_cooked",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(6).saturationMod(0.8F).build()
+        ))
+    );
+
+    // 熟龙虾膏
+    public static final RegistryObject<Item> LOBSTER_PASTE_COOKED = ITEM.register(
+        "lobster_paste_cooked",
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(7).saturationMod(0.9F).build()
+        ))
+    );
 }

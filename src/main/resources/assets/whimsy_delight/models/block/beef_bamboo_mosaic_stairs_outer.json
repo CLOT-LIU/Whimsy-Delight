@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "whimsy_delight:block/beef_bamboo_mosaic",
+    "side": "whimsy_delight:block/beef_bamboo_mosaic",
+    "top": "whimsy_delight:block/beef_bamboo_mosaic"
+  }
+}

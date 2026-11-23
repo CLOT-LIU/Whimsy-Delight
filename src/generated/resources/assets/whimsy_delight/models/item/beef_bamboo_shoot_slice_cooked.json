@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "whimsy_delight:item/beef_bamboo_shoot_slice_cooked"
+  }
+}

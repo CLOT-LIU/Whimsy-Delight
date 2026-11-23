@@ -30,6 +30,27 @@ public class ItemModelProvider extends net.minecraftforge.client.model.generator
         basicItem(WDItems.LOBSTER_PUMPKIN_SEEDS.get());
         basicItem(WDItems.LOBSTER_PUMPKIN.get());
         basicItem(WDItems.BACON_KELP.get());
+        basicItem(WDItems.ROSE_SALMON.get());
+        basicItem(WDItems.ROSE_SALMON_LEAVES.get());
+        basicItem(WDItems.ROSE_SALMON_OVARY.get());
+        basicItem(WDItems.ROSE_SALMON_SUSHI.get());
+        basicItem(WDItems.ROSE_SALMON_BOUQUET.get());
+        basicItem(WDItems.ROSE_SALMON_ROE.get());
+        basicItem(WDItems.BLOOMING_FLOWER_OF_LOVE.get());
+        basicItem(WDItems.FRUITFUL_FLOWER_OF_LOVE.get());
+        basicItem(WDItems.BEEF_BAMBOO.get());
+        basicItem(WDItems.BEEF_BAMBOO_SHOOT.get());
+        basicItem(WDItems.BEEF_BAMBOO_SHOOT_SLICE.get());
+        basicItem(WDItems.BEEF_BAMBOO_SHOOT_SLICE_COOKED.get());
+        basicItem(WDItems.BACON_KELP_RAW.get());
+        basicItem(WDItems.BACON_KELP_COOKED.get());
+        basicItem(WDItems.BAMBOO_TUBE.get());
+        basicItem(WDItems.BAMBOO_TUBE_RICE.get());
+        basicItem(WDItems.BAMBOO_TUBE_RICE_COOKED.get());
+        basicItem(WDItems.LOBSTER_MEAT_RAW.get());
+        basicItem(WDItems.LOBSTER_PASTE_RAW.get());
+        basicItem(WDItems.LOBSTER_MEAT_COOKED.get());
+        basicItem(WDItems.LOBSTER_PASTE_COOKED.get());
         // 原木、树叶、树苗的物品模型由 BlockStateProvider 的 simpleBlockItem 生成（继承方块模型）
     }
 }

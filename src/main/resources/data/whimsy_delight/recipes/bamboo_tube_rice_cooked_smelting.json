@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": { "item": "whimsy_delight:bamboo_tube_rice" },
+  "result": "whimsy_delight:bamboo_tube_rice_cooked",
+  "experience": 0.35,
+  "cookingtime": 200
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "whimsy_delight:block/beef_bamboo_planks_slab"
+    },
+    "type=double": {
+      "model": "whimsy_delight:block/beef_bamboo_planks"
+    },
+    "type=top": {
+      "model": "whimsy_delight:block/beef_bamboo_planks_slab_top"
+    }
+  }
+}

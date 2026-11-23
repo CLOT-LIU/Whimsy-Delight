@@ -1,0 +1,26 @@
+{
+	"textures": {
+		"0": "whimsy_delight:block/rose_salmon_stage_6",
+		"particle": "whimsy_delight:block/rose_salmon_stage_6"
+	},
+	"elements": [
+		{
+			"from": [8, 0, 0],
+			"to": [8, 31, 16],
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 0, 8]},
+			"faces": {
+				"east": {"uv": [16, 0.5, 0, 16], "texture": "#0"},
+				"west": {"uv": [0, 0.5, 16, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [8, 0, 0],
+			"to": [8, 31, 16],
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 0, 8]},
+			"faces": {
+				"east": {"uv": [16, 0.5, 0, 16], "texture": "#0"},
+				"west": {"uv": [0, 0.5, 16, 16], "texture": "#0"}
+			}
+		}
+	]
+}

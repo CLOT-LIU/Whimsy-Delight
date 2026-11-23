@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "whimsy_delight:rose_salmon"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  },
+  "result": [
+    {
+      "item": "whimsy_delight:rose_salmon_leaves",
+      "count": 5
+    }
+  ],
+  "sound": "minecraft:item.axe.strip"
+}

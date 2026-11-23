@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": { "item": "whimsy_delight:beef_bamboo_shoot_slice" },
+  "result": "whimsy_delight:beef_bamboo_shoot_slice_cooked",
+  "experience": 0.35,
+  "cookingtime": 200
+}

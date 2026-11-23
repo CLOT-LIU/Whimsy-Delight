@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "whimsy_delight:block/rose_salmon_stage_1"
+    },
+    "age=1": {
+      "model": "whimsy_delight:block/rose_salmon_stage_2"
+    },
+    "age=2": {
+      "model": "whimsy_delight:block/rose_salmon_stage_3"
+    },
+    "age=3": {
+      "model": "whimsy_delight:block/rose_salmon_stage_4"
+    },
+    "age=4": {
+      "model": "whimsy_delight:block/rose_salmon_stage_5"
+    },
+    "age=5": {
+      "model": "whimsy_delight:block/rose_salmon_stage_6"
+    },
+    "age=6": {
+      "model": "whimsy_delight:block/rose_salmon_stage_7"
+    }
+  }
+}

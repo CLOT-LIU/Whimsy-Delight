@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "whimsy_delight:block/beef_bamboo_mosaic"
+  }
+}

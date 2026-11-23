@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/custom_fence_post",
+  "textures": {
+    "particle": "whimsy_delight:block/beef_bamboo_planks",
+    "texture": "whimsy_delight:block/beef_bamboo_planks"
+  }
+}

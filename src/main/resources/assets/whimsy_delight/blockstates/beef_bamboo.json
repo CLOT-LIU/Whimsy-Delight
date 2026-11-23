@@ -1,0 +1,224 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "shoot": "true",
+        "offset": "0"
+      },
+      "apply": {
+        "model": "whimsy_delight:block/beef_bamboo_shoot_0"
+      }
+    },
+    {
+      "when": {
+        "shoot": "true",
+        "offset": "1"
+      },
+      "apply": {
+        "model": "whimsy_delight:block/beef_bamboo_shoot_1"
+      }
+    },
+    {
+      "when": {
+        "shoot": "true",
+        "offset": "2"
+      },
+      "apply": {
+        "model": "whimsy_delight:block/beef_bamboo_shoot_2"
+      }
+    },
+    {
+      "when": {
+        "shoot": "true",
+        "offset": "3"
+      },
+      "apply": {
+        "model": "whimsy_delight:block/beef_bamboo_shoot_3"
+      }
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "0",
+        "offset": "0"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_0_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_0_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_0_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_0_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "0",
+        "offset": "1"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_1_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_1_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_1_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_1_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "0",
+        "offset": "2"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_2_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_2_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_2_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_2_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "0",
+        "offset": "3"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_3_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_3_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_3_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_3_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "1",
+        "offset": "0"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_0_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_0_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_0_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_0_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "1",
+        "offset": "1"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_1_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_1_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_1_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_1_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "1",
+        "offset": "2"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_2_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_2_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_2_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_2_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "shoot": "false",
+        "age": "1",
+        "offset": "3"
+      },
+      "apply": [
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_3_0"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_3_1"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_3_2"
+        },
+        {
+          "model": "whimsy_delight:block/beef_bamboo_stalk_thick_3_3"
+        }
+      ]
+    },
+    {
+      "when": {
+        "leaves": "small"
+      },
+      "apply": {
+        "model": "whimsy_delight:block/beef_bamboo_small_leaves"
+      }
+    },
+    {
+      "when": {
+        "leaves": "large"
+      },
+      "apply": {
+        "model": "whimsy_delight:block/beef_bamboo_large_leaves"
+      }
+    }
+  ]
+}

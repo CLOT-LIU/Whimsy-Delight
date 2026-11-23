@@ -7,6 +7,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
@@ -20,6 +21,7 @@ import net.zhaiji.whimsy_delight.block.MeatRafflesiaCropBlock;
 import net.zhaiji.whimsy_delight.block.MilkFungusCropBlock;
 import net.zhaiji.whimsy_delight.block.LobsterPumpkinStemBlock;
 import net.zhaiji.whimsy_delight.block.RoeberryBushBlock;
+import net.zhaiji.whimsy_delight.block.RoseSalmonCropBlock;
 import net.zhaiji.whimsy_delight.init.WDBlocks;
 import net.zhaiji.whimsy_delight.init.WDItems;
 
@@ -84,6 +86,56 @@ public class BlockLootTable extends BlockLootSubProvider {
             );
 
         add(turnipBlock, turnipLoot);
+
+        // 玫鲑作物：未成熟（age 0~4）掉鱼籽（种子），阶段6（age 5）掉玫鲑，阶段7（age 6）掉玫鲑子房
+        Block roseSalmonBlock = WDBlocks.ROSE_SALMON.get();
+        LootItemCondition.Builder roseSalmonRoeStage = LootItemBlockStatePropertyCondition.hasBlockStateProperties(roseSalmonBlock)
+            .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RoseSalmonCropBlock.AGE, 0))
+            .or(LootItemBlockStatePropertyCondition.hasBlockStateProperties(roseSalmonBlock)
+                .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RoseSalmonCropBlock.AGE, 1)))
+            .or(LootItemBlockStatePropertyCondition.hasBlockStateProperties(roseSalmonBlock)
+                .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RoseSalmonCropBlock.AGE, 2)))
+            .or(LootItemBlockStatePropertyCondition.hasBlockStateProperties(roseSalmonBlock)
+                .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RoseSalmonCropBlock.AGE, 3)))
+            .or(LootItemBlockStatePropertyCondition.hasBlockStateProperties(roseSalmonBlock)
+                .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RoseSalmonCropBlock.AGE, 4)));
+        LootItemCondition.Builder roseSalmonStage6 = LootItemBlockStatePropertyCondition.hasBlockStateProperties(roseSalmonBlock)
+            .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RoseSalmonCropBlock.AGE, 5));
+        LootItemCondition.Builder roseSalmonStage7 = LootItemBlockStatePropertyCondition.hasBlockStateProperties(roseSalmonBlock)
+            .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(RoseSalmonCropBlock.AGE, 6));
+
+        LootTable.Builder roseSalmonLoot = LootTable.lootTable()
+            .withPool(
+                applyExplosionCondition(
+                    roseSalmonBlock,
+                    LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1))
+                        .add(LootItem.lootTableItem(WDItems.ROSE_SALMON_ROE.get()))
+                        .when(roseSalmonRoeStage)
+                )
+            )
+            .withPool(
+                applyExplosionCondition(
+                    roseSalmonBlock,
+                    LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1))
+                        .add(LootItem.lootTableItem(WDItems.ROSE_SALMON.get())
+                            .apply(SetItemCountFunction.setCount(UniformGenerator.between(4.0F, 6.0F))))
+                        .when(roseSalmonStage6)
+                )
+            )
+            .withPool(
+                applyExplosionCondition(
+                    roseSalmonBlock,
+                    LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1))
+                        .add(LootItem.lootTableItem(WDItems.ROSE_SALMON_OVARY.get())
+                            .apply(SetItemCountFunction.setCount(UniformGenerator.between(6.0F, 8.0F))))
+                        .when(roseSalmonStage7)
+                )
+            );
+
+        add(roseSalmonBlock, roseSalmonLoot);
 
         // 蛋茄作物：未成熟（age 0~3）掉种子，成熟（age 4）掉蛋茄
         Block eggplantBlock = WDBlocks.EGGPLANT.get();
@@ -332,6 +384,7 @@ public class BlockLootTable extends BlockLootSubProvider {
             .filter(block -> block != WDBlocks.BONEBUSH_LEAVES.get())
             .filter(block -> block != WDBlocks.SALMON_ROEBERRY.get())
             .filter(block -> block != WDBlocks.STURGEON_ROEBERRY.get())
+            .filter(block -> block != WDBlocks.ROSE_SALMON.get())
             .forEach(this::dropSelf);
     }
 

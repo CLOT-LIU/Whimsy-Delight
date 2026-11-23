@@ -1,0 +1,21 @@
+{
+  "textures": {
+    "particle": "whimsy_delight:block/beef_bamboo_stalk",
+    "side": "whimsy_delight:block/beef_bamboo_stalk",
+    "top": "whimsy_delight:block/beef_bamboo_stalk_top"
+  },
+  "elements": [
+    {
+      "from": [5.5, 0, 5.5],
+      "to": [8.5, 16, 8.5],
+      "faces": {
+        "north": { "uv": [4, 0, 7, 16], "texture": "#side" },
+        "south": { "uv": [4, 0, 7, 16], "texture": "#side" },
+        "east": { "uv": [4, 0, 7, 16], "texture": "#side" },
+        "west": { "uv": [4, 0, 7, 16], "texture": "#side" },
+        "up": { "uv": [0, 0, 4, 4], "texture": "#top", "cullface": "up" },
+        "down": { "uv": [0, 0, 4, 4], "texture": "#top", "cullface": "down" }
+      }
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import net.minecraftforge.registries.RegistryObject;
 import net.zhaiji.whimsy_delight.WhimsyDelight;
 import net.zhaiji.whimsy_delight.block.BaconKelpBlock;
 import net.zhaiji.whimsy_delight.block.BaconKelpPlantBlock;
+import net.zhaiji.whimsy_delight.block.BeefBambooBlock;
 import net.zhaiji.whimsy_delight.block.BonebushSaplingBlock;
 import net.zhaiji.whimsy_delight.block.ChickenTurnipCropBlock;
 import net.zhaiji.whimsy_delight.block.CraftingStationBlock;
@@ -21,11 +22,18 @@ import net.zhaiji.whimsy_delight.block.MeatRafflesiaCropBlock;
 import net.zhaiji.whimsy_delight.block.MilkFungusCropBlock;
 import net.zhaiji.whimsy_delight.block.ProteinSoilBlock;
 import net.zhaiji.whimsy_delight.block.RoeberryBushBlock;
+import net.zhaiji.whimsy_delight.block.RoseSalmonCropBlock;
 import net.zhaiji.whimsy_delight.init.WDItems;
+import net.minecraft.world.level.block.FenceBlock;
 import net.minecraft.world.level.block.LeavesBlock;
+import net.minecraft.world.level.block.PressurePlateBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
+import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.ButtonBlock;
+import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
@@ -158,5 +166,121 @@ public class WDBlocks {
     public static final RegistryObject<Block> STURGEON_ROEBERRY = BLOCK.register(
         "sturgeon_roeberry",
         () -> new RoeberryBushBlock(WDItems.STURGEON_ROEBERRY)
+    );
+
+    // 玫鲑作物（7 个生长阶段）
+    public static final RegistryObject<Block> ROSE_SALMON = BLOCK.register(
+        "rose_salmon",
+        RoseSalmonCropBlock::new
+    );
+
+    // —— 肥牛竹笋系列 ——
+    // 竹板（所有面同一张贴图）
+    public static final RegistryObject<Block> BEEF_BAMBOO_PLANKS = BLOCK.register(
+        "beef_bamboo_planks",
+        () -> new Block(Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO))
+    );
+
+    // 竹板楼梯
+    public static final RegistryObject<Block> BEEF_BAMBOO_PLANKS_STAIRS = BLOCK.register(
+        "beef_bamboo_planks_stairs",
+        () -> new StairBlock(BEEF_BAMBOO_PLANKS.get()::defaultBlockState, Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO))
+    );
+
+    // 竹板台阶
+    public static final RegistryObject<Block> BEEF_BAMBOO_PLANKS_SLAB = BLOCK.register(
+        "beef_bamboo_planks_slab",
+        () -> new SlabBlock(Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO))
+    );
+
+    // 竹板栅栏
+    public static final RegistryObject<Block> BEEF_BAMBOO_PLANKS_FENCE = BLOCK.register(
+        "beef_bamboo_planks_fence",
+        () -> new FenceBlock(Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO)
+            .noOcclusion())
+    );
+
+    // 竹板按钮
+    public static final RegistryObject<Block> BEEF_BAMBOO_PLANKS_BUTTON = BLOCK.register(
+        "beef_bamboo_planks_button",
+        () -> new ButtonBlock(Properties.of()
+            .noCollission()
+            .strength(0.5F)
+            .sound(SoundType.BAMBOO)
+            .pushReaction(PushReaction.DESTROY),
+            BlockSetType.BAMBOO, 30, true)
+    );
+
+    // 竹板压力板
+    public static final RegistryObject<Block> BEEF_BAMBOO_PLANKS_PRESSURE_PLATE = BLOCK.register(
+        "beef_bamboo_planks_pressure_plate",
+        () -> new PressurePlateBlock(PressurePlateBlock.Sensitivity.EVERYTHING, Properties.of()
+            .strength(0.5F)
+            .noCollission()
+            .sound(SoundType.BAMBOO)
+            .pushReaction(PushReaction.DESTROY),
+            BlockSetType.BAMBOO)
+    );
+
+    // 竹马赛克
+    public static final RegistryObject<Block> BEEF_BAMBOO_MOSAIC = BLOCK.register(
+        "beef_bamboo_mosaic",
+        () -> new Block(Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO))
+    );
+
+    // 竹马赛克楼梯
+    public static final RegistryObject<Block> BEEF_BAMBOO_MOSAIC_STAIRS = BLOCK.register(
+        "beef_bamboo_mosaic_stairs",
+        () -> new StairBlock(BEEF_BAMBOO_MOSAIC.get()::defaultBlockState, Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO))
+    );
+
+    // 竹马赛克台阶
+    public static final RegistryObject<Block> BEEF_BAMBOO_MOSAIC_SLAB = BLOCK.register(
+        "beef_bamboo_mosaic_slab",
+        () -> new SlabBlock(Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO))
+    );
+
+    // 去皮竹块（侧面 + 顶部/底部不同贴图）
+    public static final RegistryObject<Block> BEEF_BAMBOO_BLOCK = BLOCK.register(
+        "beef_bamboo_block",
+        () -> new RotatedPillarBlock(Properties.of()
+            .strength(2.0F, 3.0F)
+            .mapColor(MapColor.SAND)
+            .sound(SoundType.BAMBOO))
+    );
+
+    // 肥牛竹（竹子本体，age 0 为竹笋形态，可骨粉催熟向上生长）
+    public static final RegistryObject<Block> BEEF_BAMBOO = BLOCK.register(
+        "beef_bamboo",
+        () -> new BeefBambooBlock(Properties.of()
+            .mapColor(MapColor.PLANT)
+            .randomTicks()
+            .strength(1.0F)
+            .sound(SoundType.BAMBOO)
+            .noOcclusion()
+            .dynamicShape()
+            .ignitedByLava()
+            .isRedstoneConductor((pState, pLevel, pPos) -> false))
     );
 }

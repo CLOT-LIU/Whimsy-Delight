@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/custom_fence_inventory",
+  "textures": {
+    "texture": "whimsy_delight:block/beef_bamboo_planks"
+  }
+}

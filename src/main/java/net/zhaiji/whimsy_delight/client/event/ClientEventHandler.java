@@ -37,6 +37,8 @@ public class ClientEventHandler {
             ItemBlockRenderTypes.setRenderLayer(WDBlocks.LOBSTER_PUMPKIN_STEM_ATTACHED.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(WDBlocks.BACON_KELP.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(WDBlocks.BACON_KELP_PLANT.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(WDBlocks.ROSE_SALMON.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(WDBlocks.BEEF_BAMBOO.get(), RenderType.cutout());
 
             // 注册工作站 GUI
             MenuScreens.register(WDMenuTypes.CRAFTING_STATION.get(), CraftingStationScreen::new);

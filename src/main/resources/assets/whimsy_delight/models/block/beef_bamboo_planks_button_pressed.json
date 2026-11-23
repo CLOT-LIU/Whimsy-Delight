@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "whimsy_delight:block/beef_bamboo_planks"
+  }
+}
