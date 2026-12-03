@@ -68,3 +68,17 @@ mandatory = false
 versionRange = "[15.0,)"
 ordering = "AFTER"
 side = "BOTH"
+# GeckoLib（必装前置：大五花方块实体与模型使用其动画 API）
+[[dependencies."${mod_id}"]]
+modId = "geckolib"
+mandatory = true
+versionRange = "[4.0,)"
+ordering = "AFTER"
+side = "BOTH"
+# Farmer's Delight（可选：仅砧板切割配方需要）
+[[dependencies."${mod_id}"]]
+modId = "farmersdelight"
+mandatory = false
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"
