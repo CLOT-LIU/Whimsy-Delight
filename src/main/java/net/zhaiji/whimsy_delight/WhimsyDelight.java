@@ -12,6 +12,7 @@ import net.zhaiji.whimsy_delight.event.CommonEventManager;
 import net.zhaiji.whimsy_delight.init.WDBlockEntityType;
 import net.zhaiji.whimsy_delight.init.WDBlocks;
 import net.zhaiji.whimsy_delight.init.WDCreativeModeTab;
+import net.zhaiji.whimsy_delight.init.WDEffects;
 import net.zhaiji.whimsy_delight.init.WDItems;
 import net.zhaiji.whimsy_delight.init.WDMenuTypes;
 import net.zhaiji.whimsy_delight.init.WDRecipes;
@@ -30,6 +31,7 @@ public class WhimsyDelight {
 
         WDItems.ITEM.register(modBus);
         WDBlocks.BLOCK.register(modBus);
+        WDEffects.MOB_EFFECTS.register(modBus);
         WDBlockEntityType.BLOCK_ENTITY_TYPE.register(modBus);
         WDMenuTypes.MENU_TYPES.register(modBus);
         WDRecipes.RECIPE_TYPES.register(modBus);

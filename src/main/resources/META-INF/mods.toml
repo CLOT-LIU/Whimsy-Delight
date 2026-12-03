@@ -82,3 +82,10 @@ mandatory = false
 versionRange = "[1.0,)"
 ordering = "AFTER"
 side = "BOTH"
+# JEED（可选：效果描述展示，读取 effect.*.description 键）
+[[dependencies."${mod_id}"]]
+modId = "jeed"
+mandatory = false
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"

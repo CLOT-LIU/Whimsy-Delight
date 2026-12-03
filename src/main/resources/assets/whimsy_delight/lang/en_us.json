@@ -1,5 +1,9 @@
 {
   "itemGroup.whimsy_delight.creative_tab": "Whimsy Delights",
+  "effect.whimsy_delight.protein_sufficiency": "Protein Sufficiency",
+  "effect.whimsy_delight.protein_sufficiency.description": "Well fed on meat and full of vigor. Stores up to 5 layers. While this effect lasts, gaining Strength from food or potions consumes 1 layer and boosts that Strength by one extra level.",
+  "advancements.whimsy_delight.protein_strength_potion.title": "Pills Can't Stop",
+  "advancements.whimsy_delight.protein_strength_potion.description": "Drink a Potion of Strength while Protein Sufficiency is active, spending a layer to push your Strength one level higher.",
   "item.whimsy_delight.meat_rafflesia_seeds": "Meat Rafflesia Seeds",
   "block.whimsy_delight.meat_rafflesia": "Meat Rafflesia Plant",
   "item.whimsy_delight.meat_rafflesia_bud": "Meat Rafflesia Bud",

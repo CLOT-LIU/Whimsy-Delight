@@ -1,5 +1,9 @@
 {
   "itemGroup.whimsy_delight.creative_tab": "奇想乐事",
+  "effect.whimsy_delight.protein_sufficiency": "蛋白充足",
+  "effect.whimsy_delight.protein_sufficiency.description": "吃饱了肉，浑身是劲。最多储存 5 层，每层的等级就是可用的次数。此效果期间每次获得力量（食物或药水）都会消耗 1 层蛋白，并让获得的力量等级额外 +1。",
+  "advancements.whimsy_delight.protein_strength_potion.title": "药不能停",
+  "advancements.whimsy_delight.protein_strength_potion.description": "在「蛋白充足」期间饮下力量药水，消耗一层蛋白把力量再顶上一级。",
   "item.whimsy_delight.meat_rafflesia_seeds": "大五花种子",
   "block.whimsy_delight.meat_rafflesia": "大五花植株",
   "item.whimsy_delight.meat_rafflesia_bud": "大五花花苞",

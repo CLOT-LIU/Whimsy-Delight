@@ -38,7 +38,7 @@ public class ItemModelProvider extends net.minecraftforge.client.model.generator
         basicItem(WDItems.ROSE_SALMON_ROE.get());
         basicItem(WDItems.BLOOMING_FLOWER_OF_LOVE.get());
         basicItem(WDItems.FRUITFUL_FLOWER_OF_LOVE.get());
-        basicItem(WDItems.BEEF_BAMBOO.get());
+        // 肥牛竹物品模型为手写文件 models/item/beef_bamboo.json（继承 3D 竹竿方块模型）
         basicItem(WDItems.BEEF_BAMBOO_SHOOT.get());
         basicItem(WDItems.BEEF_BAMBOO_SHOOT_SLICE.get());
         basicItem(WDItems.BEEF_BAMBOO_SHOOT_SLICE_COOKED.get());

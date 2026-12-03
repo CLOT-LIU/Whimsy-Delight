@@ -24,10 +24,12 @@ public class WDItems {
         () -> new Item(new Item.Properties())
     );
 
-    // 大五花
+    // 大五花（可食用，吃下获得「蛋白充足」）
     public static final RegistryObject<Item> MEAT_RAFFLESIA = ITEM.register(
         "meat_rafflesia",
-        () -> new Item(new Item.Properties())
+        () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(4).saturationMod(0.5F).build()
+        ))
     );
 
     // 鸡腿萝卜（产物 = 种子）
