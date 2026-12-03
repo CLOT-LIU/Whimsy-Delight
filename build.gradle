@@ -235,5 +235,5 @@ idea {
 }
 
 java {
-    withSourcesJar()
+    // 不生成 -sources.jar（仅作为依赖库开发时才需要）
 }

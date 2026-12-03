@@ -9,6 +9,8 @@ import net.zhaiji.whimsy_delight.block.BaconKelpBlock;
 import net.zhaiji.whimsy_delight.block.BaconKelpPlantBlock;
 import net.zhaiji.whimsy_delight.block.BeefBambooBlock;
 import net.zhaiji.whimsy_delight.block.BonebushSaplingBlock;
+import net.zhaiji.whimsy_delight.block.BonebushShrubBlock;
+import net.zhaiji.whimsy_delight.block.BonebushSmallBoneBlock;
 import net.zhaiji.whimsy_delight.block.ChickenTurnipCropBlock;
 import net.zhaiji.whimsy_delight.block.CraftingStationBlock;
 import net.zhaiji.whimsy_delight.block.DuckEggplantCropBlock;
@@ -121,6 +123,18 @@ public class WDBlocks {
     public static final RegistryObject<Block> BONEBUSH_SAPLING = BLOCK.register(
         "bonebush_sapling",
         BonebushSaplingBlock::new
+    );
+
+    // 筒骨灌木（树苗长成后的常态形态）
+    public static final RegistryObject<Block> BONEBUSH_SHRUB = BLOCK.register(
+        "bonebush_shrub",
+        BonebushShrubBlock::new
+    );
+
+    // 小筒骨（破坏筒骨灌木掉落）
+    public static final RegistryObject<Block> BONEBUSH_SMALL_BONE = BLOCK.register(
+        "bonebush_small_bone",
+        BonebushSmallBoneBlock::new
     );
 
     // 龙虾南瓜

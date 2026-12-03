@@ -51,6 +51,7 @@ public class ItemModelProvider extends net.minecraftforge.client.model.generator
         basicItem(WDItems.LOBSTER_PASTE_RAW.get());
         basicItem(WDItems.LOBSTER_MEAT_COOKED.get());
         basicItem(WDItems.LOBSTER_PASTE_COOKED.get());
+        // 小筒骨为方块（模型见 BlockStateProvider#bonebushSmallBone，物品模型继承方块模型）
         // 原木、树叶、树苗的物品模型由 BlockStateProvider 的 simpleBlockItem 生成（继承方块模型）
     }
 }

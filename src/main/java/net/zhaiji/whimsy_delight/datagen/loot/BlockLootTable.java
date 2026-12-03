@@ -374,6 +374,20 @@ public class BlockLootTable extends BlockLootSubProvider {
             )
         );
 
+        // 筒骨灌木：固定掉 2 个小筒骨
+        Block bonebushShrubBlock = WDBlocks.BONEBUSH_SHRUB.get();
+        add(bonebushShrubBlock, LootTable.lootTable()
+            .withPool(
+                applyExplosionCondition(
+                    bonebushShrubBlock,
+                    LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1))
+                        .add(LootItem.lootTableItem(WDItems.BONEBUSH_SMALL_BONE.get())
+                            .apply(SetItemCountFunction.setCount(ConstantValue.exactly(2))))
+                )
+            )
+        );
+
         // 其他方块默认掉落自身
         WDBlocks.BLOCK.getEntries().stream()
             .map(RegistryObject::get)
@@ -382,6 +396,7 @@ public class BlockLootTable extends BlockLootSubProvider {
             .filter(block -> block != WDBlocks.EGGPLANT.get())
             .filter(block -> block != WDBlocks.MILK_FUNGUS.get())
             .filter(block -> block != WDBlocks.BONEBUSH_LEAVES.get())
+            .filter(block -> block != WDBlocks.BONEBUSH_SHRUB.get())
             .filter(block -> block != WDBlocks.SALMON_ROEBERRY.get())
             .filter(block -> block != WDBlocks.STURGEON_ROEBERRY.get())
             .filter(block -> block != WDBlocks.ROSE_SALMON.get())

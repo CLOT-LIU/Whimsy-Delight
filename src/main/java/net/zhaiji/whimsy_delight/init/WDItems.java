@@ -124,6 +124,17 @@ public class WDItems {
         () -> new BlockItem(WDBlocks.BONEBUSH_SAPLING.get(), new Item.Properties())
     );
 
+    public static final RegistryObject<Item> BONEBUSH_SHRUB = ITEM.register(
+        "bonebush_shrub",
+        () -> new BlockItem(WDBlocks.BONEBUSH_SHRUB.get(), new Item.Properties())
+    );
+
+    // 小筒骨（方块）
+    public static final RegistryObject<Item> BONEBUSH_SMALL_BONE = ITEM.register(
+        "bonebush_small_bone",
+        () -> new BlockItem(WDBlocks.BONEBUSH_SMALL_BONE.get(), new Item.Properties())
+    );
+
     // 龙虾南瓜种子
     public static final RegistryObject<Item> LOBSTER_PUMPKIN_SEEDS = ITEM.register(
         "lobster_pumpkin_seeds",

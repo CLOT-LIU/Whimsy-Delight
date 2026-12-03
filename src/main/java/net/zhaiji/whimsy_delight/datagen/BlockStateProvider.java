@@ -34,6 +34,8 @@ public class BlockStateProvider extends net.minecraftforge.client.model.generato
         bonebushLog();
         bonebushLeaves();
         bonebushSapling();
+        bonebushShrub();
+        bonebushSmallBone();
         salmonRoeberry();
         sturgeonRoeberry();
         lobsterPumpkin();
@@ -153,9 +155,9 @@ public class BlockStateProvider extends net.minecraftforge.client.model.generato
             .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Y)
                 .modelForState().modelFile(vertical).addModel()
             .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.X)
-                .modelForState().modelFile(horizontal).rotationX(90).addModel()
+                .modelForState().modelFile(horizontal).rotationX(90).rotationY(90).addModel()
             .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Z)
-                .modelForState().modelFile(horizontal).rotationX(90).rotationY(90).addModel();
+                .modelForState().modelFile(horizontal).rotationX(90).addModel();
         simpleBlockItem(block, vertical);
     }
 
@@ -190,6 +192,22 @@ public class BlockStateProvider extends net.minecraftforge.client.model.generato
             .partialState().with(SaplingBlock.STAGE, 0).modelForState().modelFile(model).addModel()
             .partialState().with(SaplingBlock.STAGE, 1).modelForState().modelFile(model).addModel();
         // 物品栏图标用手绘 16x16 平面图标（models/item/bonebush_sapling.json 为手写文件），不再继承 3D 方块模型
+    }
+
+    private void bonebushShrub() {
+        Block block = WDBlocks.BONEBUSH_SHRUB.get();
+        // 手写模型：models/block/bonebush_shrub.json（Blockbench 导出，含 display 变换）
+        ModelFile model = models().getExistingFile(modLoc("block/bonebush_shrub"));
+        simpleBlock(block, model);
+        simpleBlockItem(block, model);
+    }
+
+    private void bonebushSmallBone() {
+        Block block = WDBlocks.BONEBUSH_SMALL_BONE.get();
+        // 手写模型：models/block/bonebush_small_bone.json（6×8×6 短柱）
+        ModelFile model = models().getExistingFile(modLoc("block/bonebush_small_bone"));
+        simpleBlock(block, model);
+        simpleBlockItem(block, model);
     }
 
     private void salmonRoeberry() {
@@ -325,9 +343,9 @@ public class BlockStateProvider extends net.minecraftforge.client.model.generato
             .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Y)
                 .modelForState().modelFile(vertical).addModel()
             .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.X)
-                .modelForState().modelFile(horizontal).rotationX(90).addModel()
+                .modelForState().modelFile(horizontal).rotationX(90).rotationY(90).addModel()
             .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Z)
-                .modelForState().modelFile(horizontal).rotationX(90).rotationY(90).addModel();
+                .modelForState().modelFile(horizontal).rotationX(90).addModel();
         simpleBlockItem(bambooBlock, vertical);
 
         // 楼梯/台阶/栅栏/按钮/压力板：blockstate 手写（JSON 在 blockstates 目录），
