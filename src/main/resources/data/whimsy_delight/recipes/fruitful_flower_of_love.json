@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "whimsy_delight:blooming_flower_of_love" },
+    { "item": "whimsy_delight:rose_salmon_roe" }
+  ],
+  "result": {
+    "item": "whimsy_delight:fruitful_flower_of_love"
+  }
+}

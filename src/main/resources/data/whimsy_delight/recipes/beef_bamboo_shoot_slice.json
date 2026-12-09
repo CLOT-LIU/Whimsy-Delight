@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    { "item": "whimsy_delight:beef_bamboo_shoot" }
+  ],
+  "result": {
+    "count": 2,
+    "item": "whimsy_delight:beef_bamboo_shoot_slice"
+  }
+}

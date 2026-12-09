@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" },
+    { "item": "whimsy_delight:beef_bamboo" }
+  ],
+  "result": {
+    "item": "whimsy_delight:beef_bamboo_block"
+  }
+}

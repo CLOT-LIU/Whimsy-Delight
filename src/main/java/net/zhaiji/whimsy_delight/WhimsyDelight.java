@@ -4,9 +4,7 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.DistExecutor;
-import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.zhaiji.whimsy_delight.event.CommonEventManager;
 import net.zhaiji.whimsy_delight.init.WDBlockEntityType;
@@ -25,7 +23,6 @@ public class WhimsyDelight {
     public WhimsyDelight() {
         IEventBus modBus = FMLJavaModLoadingContext.get().getModEventBus();
         IEventBus forgeBus = MinecraftForge.EVENT_BUS;
-        ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, WhimsyDelightConfig.SPEC);
 
         GeckoLib.initialize();
 

@@ -15,6 +15,7 @@ import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
 import net.minecraftforge.registries.RegistryObject;
+import net.zhaiji.whimsy_delight.block.BeefBambooBlock;
 import net.zhaiji.whimsy_delight.block.ChickenTurnipCropBlock;
 import net.zhaiji.whimsy_delight.block.EggplantCropBlock;
 import net.zhaiji.whimsy_delight.block.MeatRafflesiaCropBlock;
@@ -388,6 +389,29 @@ public class BlockLootTable extends BlockLootSubProvider {
             )
         );
 
+        // 肥牛竹：固定掉自身（可继续种植/合成），竹笋形态额外掉 1 个肥牛竹笋
+        Block beefBambooBlock = WDBlocks.BEEF_BAMBOO.get();
+        LootItemCondition.Builder beefBambooShoot = LootItemBlockStatePropertyCondition.hasBlockStateProperties(beefBambooBlock)
+            .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(BeefBambooBlock.SHOOT, true));
+        add(beefBambooBlock, LootTable.lootTable()
+            .withPool(
+                applyExplosionCondition(
+                    beefBambooBlock,
+                    LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1))
+                        .add(LootItem.lootTableItem(WDItems.BEEF_BAMBOO.get()))
+                )
+            )
+            .withPool(
+                applyExplosionCondition(
+                    beefBambooBlock,
+                    LootPool.lootPool()
+                        .setRolls(ConstantValue.exactly(1))
+                        .add(LootItem.lootTableItem(WDItems.BEEF_BAMBOO_SHOOT.get()).when(beefBambooShoot))
+                )
+            )
+        );
+
         // 其他方块默认掉落自身
         WDBlocks.BLOCK.getEntries().stream()
             .map(RegistryObject::get)
@@ -400,6 +424,7 @@ public class BlockLootTable extends BlockLootSubProvider {
             .filter(block -> block != WDBlocks.SALMON_ROEBERRY.get())
             .filter(block -> block != WDBlocks.STURGEON_ROEBERRY.get())
             .filter(block -> block != WDBlocks.ROSE_SALMON.get())
+            .filter(block -> block != WDBlocks.BEEF_BAMBOO.get())
             .forEach(this::dropSelf);
     }
 

@@ -15,6 +15,30 @@
         }
       ],
       "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "whimsy_delight:beef_bamboo",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "shoot": "true"
+              }
+            }
+          ],
+          "name": "whimsy_delight:beef_bamboo_shoot"
+        }
+      ],
+      "rolls": 1.0
     }
   ],
   "random_sequence": "whimsy_delight:blocks/beef_bamboo"

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "farmersdelight" }
+  ],
+  "ingredients": [
+    { "item": "whimsy_delight:rose_salmon" },
+    { "item": "farmersdelight:cooked_rice" },
+    { "item": "minecraft:dried_kelp" }
+  ],
+  "result": {
+    "item": "whimsy_delight:rose_salmon_bouquet"
+  }
+}

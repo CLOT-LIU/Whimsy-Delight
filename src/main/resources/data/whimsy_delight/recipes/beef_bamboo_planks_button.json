@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    { "item": "whimsy_delight:beef_bamboo_planks" }
+  ],
+  "result": {
+    "item": "whimsy_delight:beef_bamboo_planks_button"
+  }
+}

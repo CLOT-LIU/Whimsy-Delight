@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "farmersdelight" }
+  ],
+  "ingredients": [
+    { "item": "whimsy_delight:rose_salmon" },
+    { "item": "farmersdelight:cooked_rice" }
+  ],
+  "result": {
+    "item": "whimsy_delight:rose_salmon_sushi"
+  }
+}

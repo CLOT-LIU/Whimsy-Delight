@@ -195,7 +195,8 @@ public class WDBlocks {
         () -> new Block(Properties.of()
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
-            .sound(SoundType.BAMBOO))
+            .sound(SoundType.BAMBOO)
+            .ignitedByLava())
     );
 
     // 竹板楼梯
@@ -204,7 +205,8 @@ public class WDBlocks {
         () -> new StairBlock(BEEF_BAMBOO_PLANKS.get()::defaultBlockState, Properties.of()
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
-            .sound(SoundType.BAMBOO))
+            .sound(SoundType.BAMBOO)
+            .ignitedByLava())
     );
 
     // 竹板台阶
@@ -213,7 +215,8 @@ public class WDBlocks {
         () -> new SlabBlock(Properties.of()
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
-            .sound(SoundType.BAMBOO))
+            .sound(SoundType.BAMBOO)
+            .ignitedByLava())
     );
 
     // 竹板栅栏
@@ -223,6 +226,7 @@ public class WDBlocks {
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
             .sound(SoundType.BAMBOO)
+            .ignitedByLava()
             .noOcclusion())
     );
 
@@ -233,6 +237,7 @@ public class WDBlocks {
             .noCollission()
             .strength(0.5F)
             .sound(SoundType.BAMBOO)
+            .ignitedByLava()
             .pushReaction(PushReaction.DESTROY),
             BlockSetType.BAMBOO, 30, true)
     );
@@ -244,6 +249,7 @@ public class WDBlocks {
             .strength(0.5F)
             .noCollission()
             .sound(SoundType.BAMBOO)
+            .ignitedByLava()
             .pushReaction(PushReaction.DESTROY),
             BlockSetType.BAMBOO)
     );
@@ -254,7 +260,8 @@ public class WDBlocks {
         () -> new Block(Properties.of()
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
-            .sound(SoundType.BAMBOO))
+            .sound(SoundType.BAMBOO)
+            .ignitedByLava())
     );
 
     // 竹马赛克楼梯
@@ -263,7 +270,8 @@ public class WDBlocks {
         () -> new StairBlock(BEEF_BAMBOO_MOSAIC.get()::defaultBlockState, Properties.of()
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
-            .sound(SoundType.BAMBOO))
+            .sound(SoundType.BAMBOO)
+            .ignitedByLava())
     );
 
     // 竹马赛克台阶
@@ -272,7 +280,8 @@ public class WDBlocks {
         () -> new SlabBlock(Properties.of()
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
-            .sound(SoundType.BAMBOO))
+            .sound(SoundType.BAMBOO)
+            .ignitedByLava())
     );
 
     // 去皮竹块（侧面 + 顶部/底部不同贴图）
@@ -281,7 +290,8 @@ public class WDBlocks {
         () -> new RotatedPillarBlock(Properties.of()
             .strength(2.0F, 3.0F)
             .mapColor(MapColor.SAND)
-            .sound(SoundType.BAMBOO))
+            .sound(SoundType.BAMBOO)
+            .ignitedByLava())
     );
 
     // 肥牛竹（竹子本体，age 0 为竹笋形态，可骨粉催熟向上生长）

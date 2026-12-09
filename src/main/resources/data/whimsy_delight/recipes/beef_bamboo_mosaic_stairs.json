@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": { "item": "whimsy_delight:beef_bamboo_mosaic" }
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "item": "whimsy_delight:beef_bamboo_mosaic_stairs"
+  },
+  "show_notification": true
+}

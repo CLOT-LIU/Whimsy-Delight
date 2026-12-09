@@ -38,6 +38,10 @@ public class JEIPlugin implements IModPlugin {
 
     @Override
     public void registerRecipes(IRecipeRegistration registration) {
+        // level 在客户端尚未进入世界时可能为空，直接用会 NPE
+        if (Minecraft.getInstance().level == null) {
+            return;
+        }
         RecipeManager recipeManager = Minecraft.getInstance().level.getRecipeManager();
         List<CraftingStationRecipe> recipes = recipeManager
             .getAllRecipesFor(WDRecipes.CRAFTING_STATION_TYPE.get());
